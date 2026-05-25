@@ -1,0 +1,38 @@
+[{
+  "_id": {
+    "$oid": "6a139207db68abc7c2fda61b"
+  },
+  "hospede_nome": "Maria Silva",
+  "quarto_numero": 101,
+  "data_checkin": "2026-06-01",
+  "data_checkout": "2026-06-05",
+  "diarias": 4,
+  "valor_total": 800,
+  "status": "confirmada"
+},
+{
+  "_id": {
+    "$oid": "6a139498db68abc7c2fda637"
+  },
+  "hospede_id": "1",
+  "hospede_snapshot": {
+    "nome": "Carlos Andrade",
+    "email": "carlos.andrade@email.com",
+    "telefone": "11987654321"
+  },
+  "quarto_id": "101",
+  "quarto_snapshot": {
+    "numero": 101,
+    "tipo": "simples",
+    "preco_diaria": 250
+  },
+  "data_checkin": "2026-06-01",
+  "data_checkout": "2026-06-05",
+  "num_noites": 4,
+  "num_hospedes": 2,
+  "valor_total": 1000,
+  "status": "confirmada",
+  "canal": "site",
+  "codigo_reserva": "HB-001",
+  "observacoes": "Nenhuma"
+}]

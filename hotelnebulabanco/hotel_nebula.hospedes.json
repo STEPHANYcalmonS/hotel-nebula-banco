@@ -1,0 +1,30 @@
+[{
+  "_id": {
+    "$oid": "6a1391d1db68abc7c2fda612"
+  },
+  "nome": "Maria Silva",
+  "cpf": "12345678900",
+  "email": "maria@email.com",
+  "telefone": "11988888888",
+  "preferencias": {
+    "tipo_quarto": "executivo"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a139441db68abc7c2fda631"
+  },
+  "nome": "Carlos Andrade",
+  "cpf": "12345678900",
+  "email": "carlos@email.com",
+  "telefone": "11999999999",
+  "endereco": {
+    "cidade": "São Paulo",
+    "estado": "SP"
+  },
+  "preferencias": {
+    "tipo_quarto": "suite",
+    "andar_alto": true
+  },
+  "ativo": true
+}]

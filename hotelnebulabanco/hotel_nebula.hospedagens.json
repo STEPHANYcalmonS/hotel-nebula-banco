@@ -1,0 +1,49 @@
+[{
+  "_id": {
+    "$oid": "6a139222db68abc7c2fda61e"
+  },
+  "hospede_nome": "Maria Silva",
+  "quarto_numero": 101,
+  "checkin": "2026-06-01",
+  "checkout": "2026-06-05",
+  "status": "ativa",
+  "servicos": [
+    {
+      "nome": "Café da manhã",
+      "valor": 50
+    },
+    {
+      "nome": "Lavanderia",
+      "valor": 80
+    }
+  ],
+  "total": 930
+},
+{
+  "_id": {
+    "$oid": "6a1394b4db68abc7c2fda63a"
+  },
+  "reserva_id": "1",
+  "hospede_id": "1",
+  "quarto_id": "101",
+  "checkin_real": "2026-06-01T14:00",
+  "checkout_real": "2026-06-05T12:00",
+  "status": "encerrada",
+  "servicos_consumidos": [
+    {
+      "nome": "Café da manhã",
+      "quantidade": 2,
+      "preco_unitario": 50,
+      "total": 100
+    },
+    {
+      "nome": "Lavanderia",
+      "quantidade": 1,
+      "preco_unitario": 80,
+      "total": 80
+    }
+  ],
+  "total_servicos": 180,
+  "total_diarias": 1000,
+  "total_geral": 1180
+}]

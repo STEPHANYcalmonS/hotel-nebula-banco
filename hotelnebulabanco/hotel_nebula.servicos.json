@@ -1,0 +1,26 @@
+[{
+  "_id": {
+    "$oid": "6a13927edb68abc7c2fda629"
+  },
+  "nome": "Café da manhã",
+  "preco": 50,
+  "categoria": "alimentacao"
+},
+{
+  "_id": {
+    "$oid": "6a13950ddb68abc7c2fda644"
+  },
+  "nome": "Café da manhã",
+  "categoria": "alimentacao",
+  "descricao": "Buffet completo",
+  "preco": 50,
+  "disponivel": true,
+  "horario": {
+    "inicio": "06:30",
+    "fim": "10:30"
+  },
+  "tags": [
+    "buffet",
+    "vegano"
+  ]
+}]

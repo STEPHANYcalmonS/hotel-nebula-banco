@@ -1,0 +1,34 @@
+[{
+  "_id": {
+    "$oid": "6a1391b1db68abc7c2fda60e"
+  },
+  "numero": 101,
+  "andar": 1,
+  "tipo": "simples",
+  "capacidade": 2,
+  "preco_diaria": 200,
+  "comodidades": [
+    "wifi",
+    "tv",
+    "ar-condicionado"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a139457db68abc7c2fda634"
+  },
+  "numero": 101,
+  "andar": 1,
+  "tipo": "simples",
+  "capacidade": 2,
+  "preco_diaria": 250,
+  "comodidades": [
+    "wifi",
+    "tv",
+    "ar-condicionado"
+  ],
+  "caracteristicas": {
+    "vista": "jardim",
+    "banheira": false
+  }
+}]

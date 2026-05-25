@@ -1,0 +1,32 @@
+[{
+  "_id": {
+    "$oid": "6a139245db68abc7c2fda623"
+  },
+  "hospede_nome": "Maria Silva",
+  "valor_total": 930,
+  "metodo": "cartao",
+  "status": "pago"
+},
+{
+  "_id": {
+    "$oid": "6a1394dcdb68abc7c2fda63e"
+  },
+  "hospedagem_id": "1",
+  "reserva_id": "1",
+  "hospede_id": "1",
+  "valor_total": 1180,
+  "status": "pago",
+  "data_pagamento": "2026-06-05",
+  "parcelas": [
+    {
+      "metodo": "cartao",
+      "valor": 1000,
+      "status": "aprovado"
+    },
+    {
+      "metodo": "pix",
+      "valor": 180,
+      "status": "aprovado"
+    }
+  ]
+}]
